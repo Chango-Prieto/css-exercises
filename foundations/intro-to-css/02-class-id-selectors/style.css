@@ -3,3 +3,7 @@
     background-color: rgb(255 0 0);
     font-family: 'Verdana', 'DejaVu Sans', 'sans-serif';
 }
+
+#id {
+    color: rgb(0 0 255);
+}
