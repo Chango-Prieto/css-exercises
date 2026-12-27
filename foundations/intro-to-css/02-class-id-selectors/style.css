@@ -12,3 +12,7 @@
 .multi {
     font-size: 24px;
 }
+
+#id2 {
+    background-color: hsl(120, 70%, 50%);
+}
