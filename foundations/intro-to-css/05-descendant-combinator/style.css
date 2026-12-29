@@ -1,4 +1,5 @@
 /* Add CSS Styling */
 div .text {
     background-color: yellow;
+    color: red;
 }
