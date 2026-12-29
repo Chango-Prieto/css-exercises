@@ -3,3 +3,7 @@
     background-color: rgb(1, 7, 14);
     color:whitesmoke;
 }
+
+.not-click {
+    background-color: rgb(255, 255, 0);
+}
